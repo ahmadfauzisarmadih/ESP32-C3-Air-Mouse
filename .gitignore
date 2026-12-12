@@ -1,0 +1,34 @@
+# Arduino IDE & build artifacts
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.eep
+*.lst
+*.sym
+*.lss
+*.tmp
+
+# PlatformIO
+.pio/
+
+# VS Code & IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Backup & log files
+*.bak
+*.log
+*~
