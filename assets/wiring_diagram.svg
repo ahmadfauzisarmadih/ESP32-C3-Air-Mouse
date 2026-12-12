@@ -1,35 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 1135" width="920" height="1135" font-family="JetBrains Mono, Consolas, Segoe UI, monospace">
-<rect width="920" height="1135" fill="#0c0c0c"/>
-<rect x="25" y="14" width="870" height="52" rx="6" fill="#141414" stroke="#262626" stroke-width="1.5"/>
-<rect x="40" y="29" width="10" height="10" fill="#c9f135"/>
-<text x="58" y="39" fill="#ffffff" font-size="15" font-weight="700">DOT-PCB WIRING — BLE AIR MOUSE ESP32-C3 (TAMPAK ATAS J → A)</text>
-<text x="58" y="56" fill="#a1a1aa" font-size="10.5">Pinout Dot-PCB Final (C15→H7 GND Feed) + BTN_DOWN di GPIO 21 (B13) + TP4056 + Switch ON/OFF + Baterai 14500</text>
-<text x="55" y="74" fill="#a1a1aa" font-size="10.5">GRID DOT-PCB: 10 KOLOM (J → A) × 24 BARIS (2.54mm) | USB-C DI KIRI</text>
-<rect x="55" y="82" width="535" height="1018" fill="#1b1815" stroke="#3a332c" stroke-width="2"/>
-<circle cx="72" cy="99" r="7" fill="#0c0c0c" stroke="#b48a5a" stroke-width="2"/>
-<circle cx="573" cy="99" r="7" fill="#0c0c0c" stroke="#b48a5a" stroke-width="2"/>
-<circle cx="72" cy="1080" r="7" fill="#0c0c0c" stroke="#b48a5a" stroke-width="2"/>
-<circle cx="573" cy="1080" r="7" fill="#0c0c0c" stroke="#b48a5a" stroke-width="2"/>
-<text x="115" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">J</text>
-<text x="115" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">J</text>
-<text x="161" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">I</text>
-<text x="161" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">I</text>
-<text x="207" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">H</text>
-<text x="207" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">H</text>
-<text x="253" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">G</text>
-<text x="253" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">G</text>
-<text x="299" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">F</text>
-<text x="299" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">F</text>
-<text x="345" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">E</text>
-<text x="345" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">E</text>
-<text x="391" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">D</text>
-<text x="391" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">D</text>
-<text x="437" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">C</text>
-<text x="437" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">C</text>
-<text x="483" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">B</text>
-<text x="483" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">B</text>
-<text x="529" y="110" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">A</text>
-<text x="529" y="1074" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">A</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 805 1135" width="805" height="1135" font-family="JetBrains Mono, Consolas, Segoe UI, monospace">
+<rect width="805" height="1135" fill="#161412"/>
+<text x="55" y="42" fill="#a1a1aa" font-size="11" font-weight="600">GRID DOT-PCB: 10 KOLOM (J → A) × 24 BARIS (2.54mm) • TAMPAK ATAS (USB-C DI KIRI)</text>
+<text x="55" y="60" fill="#c9f135" font-size="10.5" font-weight="700">GND FEED: C15 → H7 → C1 • BTN_DOWN: GPIO 21 (B13 → D23) • TP4056 + SWITCH + BATERAI 14500</text>
+<rect x="55" y="78" width="535" height="1015" fill="#1b1815" stroke="#3a332c" stroke-width="2"/>
+<circle cx="72" cy="95" r="7" fill="#0c0c0c" stroke="#b48a5a" stroke-width="2"/>
+<circle cx="573" cy="95" r="7" fill="#0c0c0c" stroke="#b48a5a" stroke-width="2"/>
+<circle cx="72" cy="1076" r="7" fill="#0c0c0c" stroke="#b48a5a" stroke-width="2"/>
+<circle cx="573" cy="1076" r="7" fill="#0c0c0c" stroke="#b48a5a" stroke-width="2"/>
+<text x="115" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">J</text>
+<text x="115" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">J</text>
+<text x="161" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">I</text>
+<text x="161" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">I</text>
+<text x="207" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">H</text>
+<text x="207" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">H</text>
+<text x="253" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">G</text>
+<text x="253" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">G</text>
+<text x="299" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">F</text>
+<text x="299" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">F</text>
+<text x="345" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">E</text>
+<text x="345" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">E</text>
+<text x="391" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">D</text>
+<text x="391" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">D</text>
+<text x="437" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">C</text>
+<text x="437" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">C</text>
+<text x="483" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">B</text>
+<text x="483" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">B</text>
+<text x="529" y="108" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">A</text>
+<text x="529" y="1070" text-anchor="middle" fill="#c9f135" font-size="14" font-weight="700">A</text>
 <text x="82" y="139" text-anchor="end" fill="#a1a1aa" font-size="12" font-weight="600">1</text>
 <text x="565" y="139" text-anchor="start" fill="#a1a1aa" font-size="12" font-weight="600">1</text>
 <text x="82" y="178" text-anchor="end" fill="#a1a1aa" font-size="12" font-weight="600">2</text>
@@ -608,119 +605,75 @@
 <polyline points="253,759 253,798 207,798 207,915 253,915" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.94"/>
 <polyline points="391,759 253,759" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.94" stroke-dasharray="6 4"/>
 <polyline points="437,681 437,673 477,673 477,447 207,447 207,369 207,213 437,213 437,135" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.94"/>
-<rect x="618" y="120" width="277" height="108" rx="4" fill="#18181b" stroke="#ef4444" stroke-width="1.6"/>
-<text x="756.5" y="141" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700">1. SLIDE SWITCH ON/OFF (SPDT)</text>
-<text x="632" y="164" fill="#e4e4e7" font-size="10">• Pin Tengah (COM) ← TP4056 OUT+</text>
-<text x="632" y="183" fill="#fca5a5" font-size="10" font-weight="700">• Pin ON → I7 (ESP32 Pin 5V)</text>
-<text x="632" y="202" fill="#a1a1aa" font-size="10">• Pin OFF → Kosong (Charge tetap jalan)</text>
-<polyline points="618,179 602,179 602,347 161,347 161,369" fill="none" stroke="#ef4444" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="618" y="255" width="277" height="125" rx="4" fill="#18181b" stroke="#3b82f6" stroke-width="1.6"/>
-<text x="756.5" y="276" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">2. MODUL CHARGER TP4056 (USB-C)</text>
-<text x="632" y="299" fill="#fca5a5" font-size="10">• OUT+ → Pin COM Slide Switch</text>
-<text x="632" y="318" fill="#ffffff" font-size="10">• OUT- → H7 (ESP32 GND / Common GND)</text>
-<text x="632" y="337" fill="#38bdf8" font-size="10">• B+ / B- → Baterai 14500 (+) / (-)</text>
-<text x="632" y="357" fill="#a1a1aa" font-size="9.5">* Tipe 6-pin (proteksi DW01A + FS8205A)</text>
-<polyline points="895,295 905,295 905,160 895,160" fill="none" stroke="#ef4444" stroke-width="2.6" stroke-linejoin="round"/>
-<polyline points="618,314 595,314 595,353 207,353 207,369" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="5 3" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="618" y="408" width="277" height="102" rx="4" fill="#18181b" stroke="#0ea5e9" stroke-width="1.6"/>
-<text x="756.5" y="429" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="700">3. BATERAI LI-ION 14500 (3.7V)</text>
-<text x="632" y="452" fill="#fca5a5" font-size="10" font-weight="700">• Kutub (+) Merah → Pad B+ TP4056</text>
-<text x="632" y="471" fill="#e4e4e7" font-size="10" font-weight="700">• Kutub (-) Hitam → Pad B- TP4056</text>
-<text x="632" y="492" fill="#fbbf24" font-size="9.3">⚠ Tegangan full 4.2V: WAJIB masuk pin 5V!</text>
-<polyline points="895,448 905,448 905,333 895,333" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linejoin="round"/>
-<rect x="618" y="535" width="277" height="565" rx="4" fill="#141414" stroke="#262626" stroke-width="1.5"/>
-<text x="632" y="558" fill="#c9f135" font-size="11" font-weight="700">TABEL PINOUT DOT-PCB (FINAL)</text>
-<rect x="632" y="573" width="10" height="10" fill="#a78bfa"/>
-<text x="648" y="582" fill="#e4e4e7" font-size="9.8">ESC     (GPIO 5) : I13 → J15–J18</text>
-<rect x="632" y="597" width="10" height="10" fill="#38bdf8"/>
-<text x="648" y="606" fill="#e4e4e7" font-size="9.8">KIRI    (GPIO 6) : H13 → J21–J24</text>
-<rect x="632" y="621" width="10" height="10" fill="#34d399"/>
-<text x="648" y="630" fill="#e4e4e7" font-size="9.8">UP      (GPIO 7) : G13 → G15–D15</text>
-<rect x="632" y="645" width="10" height="10" fill="#f472b6"/>
-<text x="648" y="654" fill="#e4e4e7" font-size="9.8">BAWAH   (GPIO21) : B13 → D23 (G23–D23)</text>
-<rect x="632" y="669" width="10" height="10" fill="#fbbf24"/>
-<text x="648" y="678" fill="#e4e4e7" font-size="9.8">MIDDLE  (GPIO 9) : E13 → D20–G20 [BOOT]</text>
-<rect x="632" y="693" width="10" height="10" fill="#fb7185"/>
-<text x="648" y="702" fill="#e4e4e7" font-size="9.8">KANAN   (GPIO10) : D13 → A21–A24</text>
-<rect x="632" y="717" width="10" height="10" fill="#c9f135"/>
-<text x="648" y="726" fill="#e4e4e7" font-size="9.8">ON/OFF  (GPIO20) : C13 → A15–A18</text>
-<rect x="632" y="741" width="10" height="10" fill="#71717a"/>
-<text x="648" y="750" fill="#e4e4e7" font-size="9.8">BLE LED (GPIO 8) : F13 (LED Onboard)</text>
-<line x1="632" y1="780" x2="881" y2="780" stroke="#262626"/>
-<text x="632" y="801" fill="#38bdf8" font-size="10.5" font-weight="700">MPU6050 (BARIS 1) &amp; POWER:</text>
-<rect x="632" y="814" width="10" height="10" fill="#f97316"/>
-<text x="648" y="823" fill="#e4e4e7" font-size="9.8">3.3V : G7 (ESP32) → B1 (MPU VCC)</text>
-<rect x="632" y="836" width="10" height="10" fill="#22c55e"/>
-<text x="648" y="845" fill="#e4e4e7" font-size="9.8">SDA  : F7 (GPIO4) → E1 (MPU SDA)</text>
-<rect x="632" y="858" width="10" height="10" fill="#eab308"/>
-<text x="648" y="867" fill="#e4e4e7" font-size="9.8">SCL  : E7 (GPIO3) → D1 (MPU SCL)</text>
-<rect x="632" y="880" width="10" height="10" fill="#ef4444"/>
-<text x="648" y="889" fill="#e4e4e7" font-size="9.8">5V   : Switch ON  → I7 (ESP32 5V)</text>
-<rect x="632" y="902" width="10" height="10" fill="#ffffff"/>
-<text x="648" y="911" fill="#e4e4e7" font-size="9.8">GND  : H7 ↔ C1 ↔ OUT- ↔ C15</text>
-<line x1="632" y1="933" x2="881" y2="933" stroke="#262626"/>
-<text x="632" y="954" fill="#ffffff" font-size="10.5" font-weight="700">RANTAI COMMON GND:</text>
-<text x="632" y="974" fill="#d4d4d8" font-size="9.5">• Kiri : D17→D18→C18→C21→D21</text>
-<text x="632" y="992" fill="#d4d4d8" font-size="9.5">• Kanan: G17→G18→H18→H21→G21</text>
-<text x="632" y="1010" fill="#d4d4d8" font-size="9.5">• Bridge: D17 ↔ G17</text>
-<text x="632" y="1028" fill="#c9f135" font-size="9.5">• Utama: C15 → H7 (ESP32) → C1 (MPU)</text>
-<text x="632" y="1053" fill="#fbbf24" font-size="9.2">Catatan: Rel biru = sinyal 4-pin switch,</text>
-<text x="632" y="1068" fill="#fbbf24" font-size="9.2">rel abu-abu = sisi GND 4-pin switch.</text>
-<text x="632" y="1085" fill="#ef4444" font-size="9.2">Matikan Switch saat flash via USB-C!</text>
-<text x="483" y="124" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">VCC</text>
+<rect x="612" y="235" width="174" height="106" fill="#18181b" stroke="#ef4444" stroke-width="1.5"/>
+<text x="699.0" y="253" text-anchor="middle" fill="#fca5a5" font-size="10" font-weight="700">SLIDE SWITCH UTAMA</text>
+<text x="622" y="275" fill="#e4e4e7" font-size="9.3">• Tengah (COM): OUT+</text>
+<text x="622" y="293" fill="#fca5a5" font-size="9.3" font-weight="700">• Pin ON: Ke I7 (5V)</text>
+<text x="622" y="311" fill="#a1a1aa" font-size="9.3">• Pin OFF: Kosong</text>
+<text x="622" y="329" fill="#c9f135" font-size="9.3" font-weight="700">[Putus jalur 5V saat OFF]</text>
+<rect x="612" y="365" width="174" height="122" fill="#18181b" stroke="#3f3f46" stroke-width="1.4"/>
+<text x="699.0" y="383" text-anchor="middle" fill="#c9f135" font-size="10" font-weight="700">TP4056 + BATERAI 14500</text>
+<text x="622" y="404" fill="#fca5a5" font-size="9.1">• OUT+ → COM Switch</text>
+<text x="622" y="421" fill="#ffffff" font-size="9.1">• OUT- → H7 (GND)</text>
+<text x="622" y="438" fill="#7dd3fc" font-size="9.1">• B+ / B- → 14500 3.7V</text>
+<text x="622" y="457" fill="#a1a1aa" font-size="8.9">• Charge tetap jalan</text>
+<text x="622" y="472" fill="#a1a1aa" font-size="8.9">  saat switch OFF</text>
+<polyline points="612,290 596,290 596,347 161,347 161,369" fill="none" stroke="#ef4444" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="612,418 590,418 590,353 207,353 207,369" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="5 3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="483" y="124" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">VCC</text>
 <text x="483" y="124" text-anchor="middle" fill="#f97316" font-size="9.5" font-weight="700">VCC</text>
-<text x="437" y="124" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">GND</text>
+<text x="437" y="124" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">GND</text>
 <text x="437" y="124" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">GND</text>
-<text x="391" y="124" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">SCL</text>
+<text x="391" y="124" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">SCL</text>
 <text x="391" y="124" text-anchor="middle" fill="#eab308" font-size="9.5" font-weight="700">SCL</text>
-<text x="345" y="124" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">SDA</text>
+<text x="345" y="124" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">SDA</text>
 <text x="345" y="124" text-anchor="middle" fill="#22c55e" font-size="9.5" font-weight="700">SDA</text>
-<text x="299" y="124" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">XDA</text>
+<text x="299" y="124" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">XDA</text>
 <text x="299" y="124" text-anchor="middle" fill="#71717a" font-size="9.5" font-weight="700">XDA</text>
-<text x="253" y="124" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">XCL</text>
+<text x="253" y="124" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">XCL</text>
 <text x="253" y="124" text-anchor="middle" fill="#71717a" font-size="9.5" font-weight="700">XCL</text>
-<text x="207" y="124" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">AD0</text>
+<text x="207" y="124" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">AD0</text>
 <text x="207" y="124" text-anchor="middle" fill="#71717a" font-size="9.5" font-weight="700">AD0</text>
-<text x="161" y="124" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">INT</text>
+<text x="161" y="124" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">INT</text>
 <text x="161" y="124" text-anchor="middle" fill="#71717a" font-size="9.5" font-weight="700">INT</text>
-<text x="483" y="386" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">0</text>
+<text x="483" y="386" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">0</text>
 <text x="483" y="386" text-anchor="middle" fill="#71717a" font-size="9.5" font-weight="700">0</text>
-<text x="437" y="386" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">1</text>
+<text x="437" y="386" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">1</text>
 <text x="437" y="386" text-anchor="middle" fill="#71717a" font-size="9.5" font-weight="700">1</text>
-<text x="391" y="386" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">2</text>
+<text x="391" y="386" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">2</text>
 <text x="391" y="386" text-anchor="middle" fill="#71717a" font-size="9.5" font-weight="700">2</text>
-<text x="345" y="386" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">3</text>
+<text x="345" y="386" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">3</text>
 <text x="345" y="386" text-anchor="middle" fill="#eab308" font-size="9.5" font-weight="700">3</text>
-<text x="299" y="386" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">4</text>
+<text x="299" y="386" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">4</text>
 <text x="299" y="386" text-anchor="middle" fill="#22c55e" font-size="9.5" font-weight="700">4</text>
-<text x="253" y="386" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">3.3</text>
+<text x="253" y="386" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">3.3</text>
 <text x="253" y="386" text-anchor="middle" fill="#f97316" font-size="9.5" font-weight="700">3.3</text>
-<text x="207" y="386" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">GND</text>
+<text x="207" y="386" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">GND</text>
 <text x="207" y="386" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">GND</text>
-<text x="161" y="386" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">5V</text>
+<text x="161" y="386" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">5V</text>
 <text x="161" y="386" text-anchor="middle" fill="#ef4444" font-size="9.5" font-weight="700">5V</text>
-<text x="483" y="592" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">21</text>
+<text x="483" y="592" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">21</text>
 <text x="483" y="592" text-anchor="middle" fill="#f472b6" font-size="9.5" font-weight="700">21</text>
-<text x="437" y="592" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">20</text>
+<text x="437" y="592" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">20</text>
 <text x="437" y="592" text-anchor="middle" fill="#c9f135" font-size="9.5" font-weight="700">20</text>
-<text x="391" y="592" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">10</text>
+<text x="391" y="592" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">10</text>
 <text x="391" y="592" text-anchor="middle" fill="#fb7185" font-size="9.5" font-weight="700">10</text>
-<text x="345" y="592" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">9</text>
+<text x="345" y="592" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">9</text>
 <text x="345" y="592" text-anchor="middle" fill="#fbbf24" font-size="9.5" font-weight="700">9</text>
-<text x="299" y="592" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">8</text>
+<text x="299" y="592" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">8</text>
 <text x="299" y="592" text-anchor="middle" fill="#71717a" font-size="9.5" font-weight="700">8</text>
-<text x="253" y="592" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">7</text>
+<text x="253" y="592" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">7</text>
 <text x="253" y="592" text-anchor="middle" fill="#34d399" font-size="9.5" font-weight="700">7</text>
-<text x="207" y="592" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">6</text>
+<text x="207" y="592" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">6</text>
 <text x="207" y="592" text-anchor="middle" fill="#38bdf8" font-size="9.5" font-weight="700">6</text>
-<text x="161" y="592" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">5</text>
+<text x="161" y="592" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">5</text>
 <text x="161" y="592" text-anchor="middle" fill="#a78bfa" font-size="9.5" font-weight="700">5</text>
-<text x="529" y="671" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">G20</text>
+<text x="529" y="671" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">G20</text>
 <text x="529" y="671" text-anchor="middle" fill="#c9f135" font-size="9.5" font-weight="700">G20</text>
-<text x="437" y="671" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">GND→H7</text>
+<text x="437" y="671" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">GND→H7</text>
 <text x="437" y="671" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">GND→H7</text>
-<text x="391" y="892" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">G9</text>
+<text x="391" y="892" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">G9</text>
 <text x="391" y="892" text-anchor="middle" fill="#fbbf24" font-size="9.5" font-weight="700">G9</text>
-<text x="391" y="1009" text-anchor="middle" fill="#0c0c0c" stroke="#0c0c0c" stroke-width="3" font-size="9.5" font-weight="700">G21</text>
+<text x="391" y="1009" text-anchor="middle" fill="#161412" stroke="#161412" stroke-width="3" font-size="9.5" font-weight="700">G21</text>
 <text x="391" y="1009" text-anchor="middle" fill="#f472b6" font-size="9.5" font-weight="700">G21</text>
 </svg>
