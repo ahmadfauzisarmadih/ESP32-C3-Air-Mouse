@@ -1,6 +1,6 @@
-# ESP32-C3 Air Mouse (`AirMouseCode`) — Dot-PCB + TP4056 + Baterai 14500 + Switch ON/OFF
+# ESP32-C3 Air Mouse — MPU6050 + TP4056 + Baterai 14500 + Switch ON/OFF
 
-Air Mouse nirkabel berbasis **Bluetooth Low Energy (BLE HID)** menggunakan **ESP32-C3 Super Mini** dan sensor giroskop **MPU6050**, dirakit pada **Dot-PCB 10×24 (2.54 mm)** dengan sistem daya portabel menggunakan **baterai Li-Ion 14500 (3.7V)**, modul charger **TP4056**, serta **slide switch ON/OFF**.
+Air Mouse nirkabel berbasis **Bluetooth Low Energy (BLE HID)** menggunakan **ESP32-C3 Super Mini** dan sensor giroskop **MPU6050**, dengan sistem daya portabel menggunakan **baterai Li-Ion 14500 (3.7V)**, modul charger **TP4056**, serta **slide switch ON/OFF**.
 
 > [!NOTE]
 > **Keterangan Modifikasi / Sumber Asli:**
