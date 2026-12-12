@@ -1,6 +1,14 @@
-// This Sketch is Made for the Esp32 C3 Super mini
-// Base Github Project: https://github.com/IYSTREEM/ESP32-Air-Mouse
-// MadeBy IYSTREEM (ESC <-> Left Click and Lock/On-Off <-> Right Click swapped)
+/**
+ * @file AirMouseCode.ino
+ * @brief BLE HID Air Mouse firmware for the ESP32-C3 Super Mini and MPU6050.
+ *
+ * Modified from: https://github.com/IYSTREEM/ESP32-Air-Mouse
+ * Key additions:
+ *  - Dedicated Keyboard ESC button (HID Report ID 2)
+ *  - Gyroscope cursor lock/unlock toggle button (defaults to locked on boot)
+ *  - Active-LOW BLE connection status LED on GPIO8 (scroll down moved to GPIO21)
+ *  - Persistent NVS gyroscope offset calibration (hold middle button on boot to recalibrate)
+ */
 
 #include <Wire.h>
 #include <Preferences.h>
@@ -13,25 +21,29 @@
 
 struct Btn;
 
-// ---------------- Pins ----------------
-const uint8_t BTN_ESC    = 6;   // Keyboard ESC (ditukar dengan Klik Kiri)
-const uint8_t BTN_LEFT   = 5;   // Klik Kiri (ditukar dengan ESC)
-const uint8_t BTN_UP     = 7;   // Scroll Atas
-const uint8_t BTN_DOWN   = 21;  // Scroll Bawah (dipindah dari GPIO8 ke GPIO21)
-const uint8_t BTN_MIDDLE = 9;   // Klik Tengah (GPIO9 = BOOT pin, jangan ditekan saat power-on/reset; tahan saat boot untuk recalibrate)
-const uint8_t BTN_RIGHT  = 20;  // Klik Kanan (ditukar dengan On/Off Gyro)
-const uint8_t BTN_LOCK   = 10;  // Tombol toggle On/Off gerak MPU6050 ke GND (ditukar dengan Klik Kanan)
-const uint8_t BLE_LED    = 8;   // LED indikator status BLE (aktif-LOW: kedip = belum terhubung, nyala konstan = terhubung)
+// === Pin Configuration ===
+const uint8_t BTN_ESC    = 6;   // Keyboard ESC key (active-LOW)
+const uint8_t BTN_LEFT   = 5;   // Mouse left click (active-LOW)
+const uint8_t BTN_UP     = 7;   // Scroll wheel up (active-LOW)
+const uint8_t BTN_DOWN   = 21;  // Scroll wheel down (reassigned from GPIO8 to keep BLE LED free)
+const uint8_t BTN_MIDDLE = 9;   // Mouse middle click; GPIO9 is also BOOT strapping pin (hold at boot to recalibrate)
+const uint8_t BTN_RIGHT  = 20;  // Mouse right click (active-LOW)
+const uint8_t BTN_LOCK   = 10;  // Toggle gyroscope cursor movement ON/OFF (active-LOW)
+const uint8_t BLE_LED    = 8;   // Onboard BLE status LED (active-LOW: blinks while advertising, solid when connected)
 
 const uint8_t I2C_SDA    = 4;
 const uint8_t I2C_SCL    = 3;
 
+// === MPU6050 I2C Interface ===
 const uint8_t MPU_ADDR      = 0x68;
 const uint8_t REG_PWR_MGMT1 = 0x6B;
 const uint8_t REG_GYRO_CFG  = 0x1B;
 const uint8_t GYRO_YOUT_H   = 0x45;
 const uint8_t GYRO_ZOUT_H   = 0x47;
 
+/**
+ * Wake the MPU6050 from sleep and configure gyro full-scale range to +/-250 deg/s (FS_SEL = 0).
+ */
 bool initMPU() {
   Wire.beginTransmission(MPU_ADDR);
   Wire.write(REG_PWR_MGMT1);
@@ -48,6 +60,9 @@ bool initMPU() {
   return true;
 }
 
+/**
+ * Read raw 16-bit signed angular rate values for Y and Z axes (big-endian registers).
+ */
 bool readGyroYZ(int16_t* gy, int16_t* gz) {
   Wire.beginTransmission(MPU_ADDR);
   Wire.write(GYRO_YOUT_H);
@@ -60,6 +75,7 @@ bool readGyroYZ(int16_t* gy, int16_t* gz) {
   return true;
 }
 
+// === Motion Tuning & Timing ===
 float horizontalDivisor = 8.0f;
 float verticalDivisor   = 5.0f;
 float gyroDeadzone      = 0.8f;
@@ -74,8 +90,8 @@ const unsigned long BLE_BLINK_MS     = 250;
 float gyroYoffset = 0, gyroZoffset = 0;
 float smoothVx = 0, smoothVy = 0;
 
-// Status aktif/nonaktif gerakan MPU6050
-bool mpuActive = false;
+// === Input State & Debouncing ===
+bool mpuActive = false;  // Starts locked on boot to prevent unintended cursor drift
 bool lastLockReading = HIGH;
 bool stableLockState = HIGH;
 unsigned long lastLockDebounceTime = 0;
@@ -106,6 +122,9 @@ const uint8_t BTN_LEFT_BIT   = 0x01;
 const uint8_t BTN_RIGHT_BIT  = 0x02;
 const uint8_t BTN_MIDDLE_BIT = 0x04;
 
+/**
+ * Update debounced active-LOW button state. Returns true on stable state transition.
+ */
 bool updateButton(Btn &btn) {
   bool reading = (digitalRead(btn.pin) == LOW);
 
@@ -117,16 +136,19 @@ bool updateButton(Btn &btn) {
   if ((millis() - btn.lastChangeTime) > DEBOUNCE_MS) {
     if (btn.stableState != btn.rawState) {
       btn.stableState = btn.rawState;
-      return true; // changed
+      return true;
     }
   }
   return false;
 }
 
+/**
+ * Drive the active-LOW BLE status LED: solid when connected, blinking while advertising.
+ */
 void updateBleLed() {
   if (deviceConnected) {
     bleLedState = true;
-    digitalWrite(BLE_LED, LOW); // Aktif-LOW: nyala konstan saat terhubung
+    digitalWrite(BLE_LED, LOW);
     return;
   }
 
@@ -138,6 +160,9 @@ void updateBleLed() {
   }
 }
 
+/**
+ * Toggle cursor movement state on falling edge of BTN_LOCK.
+ */
 void handleLockButton() {
   bool reading = digitalRead(BTN_LOCK);
 
@@ -151,7 +176,7 @@ void handleLockButton() {
       stableLockState = reading;
       if (stableLockState == LOW) {
         mpuActive = !mpuActive;
-        // Reset velocity halus agar kursor tidak meloncat saat diaktifkan kembali
+        // Clear residual filter velocity so the cursor does not jump when re-enabled
         smoothVx = 0;
         smoothVy = 0;
         Serial.print("MPU6050 Movement: ");
@@ -161,6 +186,7 @@ void handleLockButton() {
   }
 }
 
+// === BLE HID Descriptor & Callbacks ===
 static const uint8_t hidReportDescriptor[] = {
   // Report ID 1: Mouse
   0x05, 0x01,
@@ -238,6 +264,9 @@ class MouseServerCallbacks : public NimBLEServerCallbacks {
   }
 };
 
+/**
+ * Initialize NimBLE HID server, mouse/keyboard report maps, and start advertising.
+ */
 void setupBle() {
   NimBLEDevice::init("ESP32 Air Mouse");
 
@@ -268,6 +297,9 @@ void setupBle() {
   Serial.println("BLE mouse advertising. Pair it from your computer/phone Bluetooth settings.");
 }
 
+/**
+ * Transmit a 4-byte HID mouse report (buttons, dx, dy, wheel).
+ */
 void sendMouseReport(int8_t buttons, int8_t dx, int8_t dy, int8_t wheel) {
   if (!deviceConnected || inputMouse == nullptr) return;
 
@@ -282,6 +314,9 @@ void sendMouseReport(int8_t buttons, int8_t dx, int8_t dy, int8_t wheel) {
   inputMouse->notify();
 }
 
+/**
+ * Transmit an 8-byte HID keyboard boot-style report (modifier + single keycode).
+ */
 void sendKeyReport(uint8_t modifier, uint8_t keycode) {
   if (!deviceConnected || inputKeyboard == nullptr) return;
 
@@ -290,8 +325,13 @@ void sendKeyReport(uint8_t modifier, uint8_t keycode) {
   inputKeyboard->notify();
 }
 
+// === Gyroscope Calibration ===
 Preferences prefs;
 
+/**
+ * Sample stationary gyro readings to compute zero-rate offsets (131 LSB / deg/s at FS_SEL=0).
+ * Resets accumulation if motion exceeds stillThresholdDegS; returns false if timeout < 30 samples.
+ */
 bool calibrateGyro(unsigned long timeoutMs = 6000) {
   const int required = 250;
   const float stillThresholdDegS = 3.0f;
@@ -333,6 +373,7 @@ bool calibrateGyro(unsigned long timeoutMs = 6000) {
   return true;
 }
 
+// === Application Lifecycle & Input Handlers ===
 void setup() {
   Serial.begin(115200);
 
@@ -380,8 +421,8 @@ void setup() {
 
 void handleEscButton() {
   if (updateButton(escBtn)) {
-    if (escBtn.stableState) sendKeyReport(0x00, 0x29); // ESC
-    else                    sendKeyReport(0x00, 0x00); // Release
+    if (escBtn.stableState) sendKeyReport(0x00, 0x29); // HID Usage ID 0x29 = Keyboard Escape
+    else                    sendKeyReport(0x00, 0x00); // Release key
   }
 }
 
@@ -428,6 +469,9 @@ void handleScrollButtons() {
   }
 }
 
+/**
+ * Read gyro Y/Z axes, apply calibration offset, deadzone, exponential smoothing, and send mouse delta.
+ */
 void handleMovement() {
   int16_t rawGY, rawGZ;
   if (!readGyroYZ(&rawGY, &rawGZ)) return;
